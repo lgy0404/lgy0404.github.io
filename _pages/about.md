@@ -184,6 +184,7 @@ I am a Ph.D. candidate in the Department of Control Science and Engineering at Z
 <span class='anchor' id='news'></span>
 # 🔥 News
 
+- *2026.12*: &nbsp;🎉 [MobileForge](https://mobile-forge.github.io/) and [CUA-Universe](https://arxiv.org/abs/2609.05374) have been accepted to **AAAI 2027**!
 - *2026.11*: &nbsp;🎤 I gave a talk at [SEE Conf 2026](https://seeconf.antgroup.com/#agenda), sharing the system architecture and algorithms behind nanoMuse, our open-source personal agent.
 - *2026.10*: &nbsp;🔥🔥 Our new work [nanoMuse](https://arxiv.org/abs/2610.08699) was released, an open-source personal agent for every device you own ([code](https://github.com/nano-muse/nanoMuse), 800+ GitHub stars). Featured as [🤗 HF Daily Paper #3](https://huggingface.co/papers/2610.08699)!
 - *2026.07*: &nbsp;🎉🎉 [MemGUI-Bench](https://lgy0404.github.io/MemGUI-Bench/) was accepted by ACM MM 2026.
@@ -222,7 +223,7 @@ I am a Ph.D. candidate in the Department of Control Science and Engineering at Z
 <div class="paper-card">
   <div class="paper-card__image">
     <div class="paper-card__thumb">
-      <span class="paper-card__badge paper-card__badge--venue">Preprint</span>
+      <span class="paper-card__badge paper-card__badge--venue">AAAI 2027</span>
       <a href="https://arxiv.org/abs/2606.19930">
         <img src="./images/paper-images/mobileforge-main-performance.png" alt="MobileForge main performance" width="1200" height="410" loading="lazy" decoding="async">
       </a>
