@@ -4,7 +4,10 @@
     {% for item in site.data.news limit: visible_count %}
     <li class="news-item">
       <time class="news-date" datetime="{{ item.date }}">{{ item.date | replace: '-', '.' }}</time>
-      <div class="news-text">{{ item.text | markdownify }}</div>
+      <div class="news-content">
+        {% if item.emoji %}<span class="news-emoji" aria-hidden="true">{{ item.emoji }}</span>{% endif %}
+        <div class="news-text">{{ item.text | markdownify }}</div>
+      </div>
     </li>
     {% endfor %}
   </ul>
@@ -18,7 +21,10 @@
       {% for item in site.data.news offset: visible_count %}
       <li class="news-item">
         <time class="news-date" datetime="{{ item.date }}">{{ item.date | replace: '-', '.' }}</time>
-        <div class="news-text">{{ item.text | markdownify }}</div>
+        <div class="news-content">
+          {% if item.emoji %}<span class="news-emoji" aria-hidden="true">{{ item.emoji }}</span>{% endif %}
+          <div class="news-text">{{ item.text | markdownify }}</div>
+        </div>
       </li>
       {% endfor %}
     </ul>
