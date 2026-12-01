@@ -1,0 +1,27 @@
+{% assign visible_count = 6 %}
+<div class="news-feed">
+  <ul class="news-list">
+    {% for item in site.data.news limit: visible_count %}
+    <li class="news-item">
+      <time class="news-date" datetime="{{ item.date }}">{{ item.date | replace: '-', '.' }}</time>
+      <div class="news-text">{{ item.text | markdownify }}</div>
+    </li>
+    {% endfor %}
+  </ul>
+  {% if site.data.news.size > visible_count %}
+  <details class="news-archive">
+    <summary>
+      <span class="news-show-all">Show all news</span><span class="news-show-less">Show less</span>
+      <span class="news-count">{{ site.data.news.size }} updates</span>
+    </summary>
+    <ul class="news-list">
+      {% for item in site.data.news offset: visible_count %}
+      <li class="news-item">
+        <time class="news-date" datetime="{{ item.date }}">{{ item.date | replace: '-', '.' }}</time>
+        <div class="news-text">{{ item.text | markdownify }}</div>
+      </li>
+      {% endfor %}
+    </ul>
+  </details>
+  {% endif %}
+</div>

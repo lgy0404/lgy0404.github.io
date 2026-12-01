@@ -20,6 +20,68 @@ redirect_from:
     white-space: nowrap;
   }
 
+  .news-feed .news-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .news-feed .news-item {
+    display: grid;
+    grid-template-columns: 5.4em minmax(0, 1fr);
+    gap: 0.8em;
+    margin: 0;
+    padding: 0.55em 0;
+    line-height: 1.65;
+  }
+  .news-date {
+    color: #65768a;
+    font-variant-numeric: tabular-nums;
+    font-size: 0.92em;
+    padding-top: 0.07em;
+  }
+  .news-text p {
+    margin: 0;
+  }
+  .news-archive {
+    margin-top: 0.65em;
+    border-top: 1px solid #e7edf2;
+  }
+  .news-archive summary {
+    width: fit-content;
+    padding: 0.65em 0;
+    color: #276b9c;
+    cursor: pointer;
+    font-size: 0.92em;
+    font-weight: 600;
+  }
+  .news-archive summary:hover {
+    color: #17476b;
+  }
+  .news-archive summary:focus-visible {
+    outline: 2px solid #276b9c;
+    outline-offset: 4px;
+    border-radius: 2px;
+  }
+  .news-count {
+    margin-left: 0.7em;
+    color: #65768a;
+    font-size: 0.9em;
+    font-weight: 400;
+  }
+  .news-show-less,
+  .news-archive[open] .news-show-all {
+    display: none;
+  }
+  .news-archive[open] .news-show-less {
+    display: inline;
+  }
+  @media (max-width: 480px) {
+    .news-feed .news-item {
+      grid-template-columns: 4.6em minmax(0, 1fr);
+      gap: 0.55em;
+    }
+  }
+
   .author-more {
     display: inline;
   }
@@ -184,18 +246,7 @@ I am a Ph.D. candidate in the Department of Control Science and Engineering at Z
 <span class='anchor' id='news'></span>
 # 🔥 News
 
-- *2026.12*: &nbsp;🎉 [MobileForge](https://mobile-forge.github.io/) and [CUA-Universe](https://arxiv.org/abs/2609.05374) have been accepted to **AAAI 2027**!
-- *2026.11*: &nbsp;🎤 I gave a talk at [SEE Conf 2026](https://seeconf.antgroup.com/#agenda), sharing the system architecture and algorithms behind nanoMuse, our open-source personal agent.
-- *2026.10*: &nbsp;🔥🔥 Our new work [nanoMuse](https://arxiv.org/abs/2610.08699) was released, an open-source personal agent for every device you own ([code](https://github.com/nano-muse/nanoMuse), 800+ GitHub stars). Featured as [🤗 HF Daily Paper #3](https://huggingface.co/papers/2610.08699)!
-- *2026.07*: &nbsp;🎉🎉 [MemGUI-Bench](https://lgy0404.github.io/MemGUI-Bench/) was accepted by ACM MM 2026.
-- *2026.06*: Our new work [MobileForge](https://mobile-forge.github.io/) was released, introducing annotation-free adaptation for mobile GUI agents.
-- *2026.06*: Our new work [MemGUI-Agent](https://memgui-agent.github.io/) was released, introducing an end-to-end long-horizon mobile GUI agent with proactive context management.
-- *2026.05*: Recognized as a Silver Reviewer for ICML 2026.
-- *2026.04*: [LearnAct](https://lgy0404.github.io/LearnAct/) was accepted by ACL 2026 (Findings).
-- *2026.02*: Our new work [MemGUI-Bench](https://lgy0404.github.io/MemGUI-Bench/) was released, introducing a memory-centric benchmark for mobile GUI agents in dynamic environments.
-- *2025.10*: Our survey [LLM-Powered GUI Agents in Phone Automation](https://arxiv.org/abs/2504.19838) was published in TMLR.
-- *2025.04*: Our survey [LLM-Powered GUI Agents in Phone Automation: Surveying Progress and Prospects](https://arxiv.org/abs/2504.19838) was released.
-- *2025.04*: Our new work [LearnAct](https://arxiv.org/abs/2504.13805) was released, introducing a few-shot mobile GUI agent with a unified demonstration benchmark.
+{% include news.html %}
 
 <span class='anchor' id='selected-work'></span>
 # 📝 Selected Work
@@ -324,13 +375,17 @@ I am a Ph.D. candidate in the Department of Control Science and Engineering at Z
 
 ## Selected Collaborations
 
+- [**CUA-Universe: A Scalable and Dynamic Environment for Hybrid GUI+CLI Agents**](https://arxiv.org/abs/2609.05374) \
+<span style="font-size: 0.93em;"><img src="./images/logo-author.png" style="width: 1em; position: relative; top: -0.1em;"> Haoting Shi, Wenhao Wang, Weicheng Fang, Yaozhong Liang, Tian Jin, Pengxiang Zhao, **<u>Guangyi Liu</u>**, Siheng Chen, and Yanfeng Wang.</span>\
+<span style="font-size: 0.93em;"><img src="./images/logo-venue.png" style="width: 0.975em; position: relative; top: -0.115em;"> **AAAI 2027**</span>
+
 - [**UI-R1: Enhancing Efficient Action Prediction of GUI Agents by Reinforcement Learning**](https://ojs.aaai.org/index.php/AAAI/article/view/38816) \
 <span style="font-size: 0.93em;"><img src="./images/logo-author.png" style="width: 1em; position: relative; top: -0.1em;"> Zhengxi Lu, Yuxiang Chai, Yaxuan Guo, Xi Yin, Liang Liu, Hao Wang, Han Xiao, Shuai Ren, Pengxiang Zhao, **<u>Guangyi Liu</u>**, Guanjing Xiong, and Hongsheng Li.</span>\
 <span style="font-size: 0.93em;"><img src="./images/logo-venue.png" style="width: 0.975em; position: relative; top: -0.115em;"> **AAAI 2026**</span>\
 <a href="https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13436621043121462425,11490050979982859007"><img alt="Google Scholar citations" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Flgy0404%2Flgy0404.github.io%2Frefs%2Fheads%2Fgoogle-scholar-stats%2Fgs_data.json&query=%24.publication_metrics.ui_r1.num_citations&label=Citations&color=white&logo=Google%20Scholar&style=flat-square&labelColor=white&cacheSeconds=10" style="border: 1px solid #ccc; border-radius: 4px;"></a>
 
-- [**A3: Android Agent Arena for Mobile GUI Agents**](https://openreview.net/forum?id=zE2tVigoub) \
-<span style="font-size: 0.93em;"><img src="./images/logo-author.png" style="width: 1em; position: relative; top: -0.1em;"> Yuxiang Chai, Shunye Tang, Han Xiao, Weifeng Lin, Liang Liu, Hanhao Li, Jiayu Zhang, Pengxiang Zhao, **<u>Guangyi Liu</u>**, Rongduo Han, Guozhi Wang, Shuai Ren, Siyuan Huang, and Hongsheng Li.</span>\
+- [**A3: Android Agent Arena for Mobile GUI Agents with Essential-State Procedural Evaluation**](https://aclanthology.org/2026.findings-acl.184/) \
+<span style="font-size: 0.93em;"><img src="./images/logo-author.png" style="width: 1em; position: relative; top: -0.1em;"> Yuxiang Chai, Shunye Tang, Han Xiao, Weifeng Lin, Hanhao Li, Jiayu Zhang, Liang Liu, Pengxiang Zhao, **<u>Guangyi Liu</u>**, Guozhi Wang, Shuai Ren, Rongduo Han, Haining Zhang, Siyuan Huang, and Hongsheng Li.</span>\
 <span style="font-size: 0.93em;"><img src="./images/logo-venue.png" style="width: 0.975em; position: relative; top: -0.115em;"> **ACL 2026 Findings**</span>\
 <a href="https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14530162543617210928,7058152315375786309"><img alt="Google Scholar citations" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Flgy0404%2Flgy0404.github.io%2Frefs%2Fheads%2Fgoogle-scholar-stats%2Fgs_data.json&query=%24.publication_metrics.a3.num_citations&label=Citations&color=white&logo=Google%20Scholar&style=flat-square&labelColor=white&cacheSeconds=10" style="border: 1px solid #ccc; border-radius: 4px;"></a>
 
@@ -339,13 +394,13 @@ I am a Ph.D. candidate in the Department of Control Science and Engineering at Z
 <span style="font-size: 0.93em;"><img src="./images/logo-venue.png" style="width: 0.975em; position: relative; top: -0.115em;"> **ACL 2026 Findings**</span>\
 <a href="https://github.com/wwh0411/FedGUI"><img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/wwh0411/FedGUI?style=flat-square&logo=github&logoColor=black&labelColor=white&color=white&label=Stars&cacheSeconds=10" style="border: 1px solid #ccc; border-radius: 4px;"></a> <a href="https://scholar.google.com/citations?user=XqQp-fkAAAAJ&hl=zh-CN"><img alt="Google Scholar citations" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Flgy0404%2Flgy0404.github.io%2Frefs%2Fheads%2Fgoogle-scholar-stats%2Fgs_data.json&query=%24.publication_metrics.fedgui.num_citations&label=Citations&color=white&logo=Google%20Scholar&style=flat-square&labelColor=white&cacheSeconds=10" style="border: 1px solid #ccc; border-radius: 4px;"></a>
 
-- [**UI-Copilot: Advancing Long-Horizon GUI Automation via Tool-Integrated Policy Optimization**](https://arxiv.org/abs/2604.13822) \
+- [**UI-Copilot: Advancing Long-Horizon GUI Automation via Tool-Integrated Policy Optimization**](https://aclanthology.org/2026.acl-long.904/) \
 <span style="font-size: 0.93em;"><img src="./images/logo-author.png" style="width: 1em; position: relative; top: -0.1em;"> Zhengxi Lu, Fei Tang, **<u>Guangyi Liu</u>**, Kaitao Song, Xu Tan, Jin Ma, Wenqi Zhang, Weiming Lu, Jun Xiao, Yueting Zhuang, and Yongliang Shen.</span>\
 <span style="font-size: 0.93em;"><img src="./images/logo-venue.png" style="width: 0.975em; position: relative; top: -0.115em;"> **ACL 2026 Main**</span>\
 <a href="https://scholar.google.com/citations?user=XqQp-fkAAAAJ&hl=zh-CN"><img alt="Google Scholar citations" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Flgy0404%2Flgy0404.github.io%2Frefs%2Fheads%2Fgoogle-scholar-stats%2Fgs_data.json&query=%24.publication_metrics.ui_copilot.num_citations&label=Citations&color=white&logo=Google%20Scholar&style=flat-square&labelColor=white&cacheSeconds=10" style="border: 1px solid #ccc; border-radius: 4px;"></a>
 
-- [**MAS-Bench: A Unified Benchmark for Shortcut-Augmented Hybrid Mobile GUI Agents**](https://arxiv.org/abs/2509.06477) \
-<span style="font-size: 0.93em;"><img src="./images/logo-author.png" style="width: 1em; position: relative; top: -0.1em;"> Pengxiang Zhao, **<u>Guangyi Liu</u>**, Yaozhen Liang, Weiqing He, Zhengxi Lu, Yuehao Huang, Yaxuan Guo, Kexin Zhang, Hao Wang, Liang Liu, and Yong Liu.</span>\
+- [**MAS-Bench: A Unified Benchmark for Shortcut-Augmented Hybrid Mobile GUI Agents**](https://aclanthology.org/2026.acl-long.316/) \
+<span style="font-size: 0.93em;"><img src="./images/logo-author.png" style="width: 1em; position: relative; top: -0.1em;"> Pengxiang Zhao, **<u>Guangyi Liu</u>**, Yaozhen Liang, Weiqing He, Zhengxi Lu, WenHao Wang, Yuehao Huang, Yuxiang Chai, Zhaolu Kang, Yaxuan Guo, Hao Wang, Kexin Zhang, Liang Liu, and Yong Liu.</span>\
 <span style="font-size: 0.93em;"><img src="./images/logo-venue.png" style="width: 0.975em; position: relative; top: -0.115em;"> **ACL 2026 Main**</span>\
 <a href="https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9453730861622247470"><img alt="Google Scholar citations" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Flgy0404%2Flgy0404.github.io%2Frefs%2Fheads%2Fgoogle-scholar-stats%2Fgs_data.json&query=%24.publication_metrics.mas_bench.num_citations&label=Citations&color=white&logo=Google%20Scholar&style=flat-square&labelColor=white&cacheSeconds=10" style="border: 1px solid #ccc; border-radius: 4px;"></a>
 
@@ -354,10 +409,33 @@ I am a Ph.D. candidate in the Department of Control Science and Engineering at Z
 <span style="font-size: 0.93em;"><img src="./images/logo-venue.png" style="width: 0.975em; position: relative; top: -0.115em;"> **EMNLP 2025 Main (Oral)**</span>\
 <a href="https://github.com/wwh0411/FedMABench"><img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/wwh0411/FedMABench?style=flat-square&logo=github&logoColor=black&labelColor=white&color=white&label=Stars&cacheSeconds=10" style="border: 1px solid #ccc; border-radius: 4px;"></a> <a href="https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4859074859912844261"><img alt="Google Scholar citations" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Flgy0404%2Flgy0404.github.io%2Frefs%2Fheads%2Fgoogle-scholar-stats%2Fgs_data.json&query=%24.publication_metrics.fedmabench.num_citations&label=Citations&color=white&logo=Google%20Scholar&style=flat-square&labelColor=white&cacheSeconds=10" style="border: 1px solid #ccc; border-radius: 4px;"></a>
 
-- [**MobileA3gent: Training Mobile GUI Agents Using Decentralized Self-Sourced Data from Diverse Users**](https://aclanthology.org/2025.hcinlp-1.8/) \
+- [**MobileA3gent: Training Mobile GUI Agents Using Decentralized Self-Sourced Data from Diverse Users**](https://github.com/wwh0411/MobileA3gent) \
 <span style="font-size: 0.93em;"><img src="./images/logo-author.png" style="width: 1em; position: relative; top: -0.1em;"> Wenhao Wang, Mengying Yuan, Zijie Yu, **<u>Guangyi Liu</u>**, Rui Ye, Tian Jin, Siheng Chen, and Yanfeng Wang.</span>\
 <span style="font-size: 0.93em;"><img src="./images/logo-venue.png" style="width: 0.975em; position: relative; top: -0.115em;"> **ACM MM 2026**</span>\
 <a href="https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10794877405588499537,10796259486820381126"><img alt="Google Scholar citations" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Flgy0404%2Flgy0404.github.io%2Frefs%2Fheads%2Fgoogle-scholar-stats%2Fgs_data.json&query=%24.publication_metrics.mobilea3gent.num_citations&label=Citations&color=white&logo=Google%20Scholar&style=flat-square&labelColor=white&cacheSeconds=10" style="border: 1px solid #ccc; border-radius: 4px;"></a>
+
+<!-- ExpAct and MobileWizard author excerpts follow the supplied Scholar record;
+     ellipses preserve author order without expanding unverified names. -->
+- [**ExpAct: Building and Evolving Structural and Procedural Experience for Mobile GUI Agents**](https://openreview.net/forum?id=qkSahzB9hh) \
+<span style="font-size: 0.93em;"><img src="./images/logo-author.png" style="width: 1em; position: relative; top: -0.1em;"> Shunye Tang, Yuxiang Chai, Yaxuan Guo, …, **<u>Guangyi Liu</u>**, et al.</span>\
+<span style="font-size: 0.93em;"><img src="./images/logo-venue.png" style="width: 0.975em; position: relative; top: -0.115em;"> **Preprint, 2026**</span>
+
+- [**MobileWizard: A Data-Efficient GUI Agent with Structured Reasoning and Progressive Reinforcement Learning**](https://openreview.net/forum?id=Aobvdp3XmP) \
+<span style="font-size: 0.93em;"><img src="./images/logo-author.png" style="width: 1em; position: relative; top: -0.1em;"> Weifeng Lin, Yuxiang Chai, Han Xiao, …, **<u>Guangyi Liu</u>**, et al.</span>\
+<span style="font-size: 0.93em;"><img src="./images/logo-venue.png" style="width: 0.975em; position: relative; top: -0.115em;"> **Preprint**</span>
+
+- [**CleanRM: Reward Modeling from Noisy Feedback with a Few Clean Feedback for RLHF**](https://arxiv.org/abs/2610.21138) \
+<span style="font-size: 0.93em;"><img src="./images/logo-author.png" style="width: 1em; position: relative; top: -0.1em;"> Licheng Pan, Haocheng Yang, Yuzhou Chen, Yichen Sun, Yuan Lu, Yunfei Teng, Jiajun Fan, **<u>Guangyi Liu</u>**, Zhixuan Chu, and Hao Wang.</span>\
+<span style="font-size: 0.93em;"><img src="./images/logo-venue.png" style="width: 0.975em; position: relative; top: -0.115em;"> **Preprint, 2026**</span>
+
+<!-- Also indexed by Scholar under the earlier title "Inverse Methods for Missing Data Imputation". -->
+- [**Iterative Missing Data Imputation with Model Form Adaptation and Non-Missing Feature Supervision**](https://proceedings.neurips.cc/paper_files/paper/2025/hash/1deebc57976495c915f109a132910d8a-Abstract-Conference.html) \
+<span style="font-size: 0.93em;"><img src="./images/logo-author.png" style="width: 1em; position: relative; top: -0.1em;"> Hao Wang, Zhengnan Li, Zhichao Chen, Xu Chen, Shuting He, **<u>Guangyi Liu</u>**, Haoxuan Li, and Zhouchen Lin.</span>\
+<span style="font-size: 0.93em;"><img src="./images/logo-venue.png" style="width: 0.975em; position: relative; top: -0.115em;"> **NeurIPS 2025**</span>
+
+- [**Mixture of Low Rank Adaptation with Partial Parameter Sharing for Time Series Forecasting**](https://arxiv.org/abs/2505.17872) \
+<span style="font-size: 0.93em;"><img src="./images/logo-author.png" style="width: 1em; position: relative; top: -0.1em;"> Licheng Pan, Zhichao Chen, Haoxuan Li, **<u>Guangyi Liu</u>**, Zhijian Xu, Zhaoran Liu, Hao Wang, and Ying Wei.</span>\
+<span style="font-size: 0.93em;"><img src="./images/logo-venue.png" style="width: 0.975em; position: relative; top: -0.115em;"> **Preprint, 2025**</span>
 
 <span class='anchor' id='education'></span>
 # 📖 Education
