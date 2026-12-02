@@ -109,6 +109,36 @@ redirect_from:
     }
   }
 
+  .talk-entry {
+    padding: 0.5em 0 0.75em;
+    border-bottom: 1px solid #ececec;
+  }
+  .talk-entry:last-child {
+    border-bottom: 0;
+  }
+  .talk-entry .talk-title {
+    margin: 0;
+    font-size: 1.1em;
+    line-height: 1.5;
+    text-wrap: balance;
+  }
+  .talk-entry .talk-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3em 1em;
+    margin: 0.4em 0 0;
+    color: #65768a;
+    font-size: 0.95em;
+    line-height: 1.6;
+  }
+  .talk-date {
+    font-variant-numeric: tabular-nums;
+  }
+  .talk-slides {
+    font-weight: 600;
+    white-space: nowrap;
+  }
+
   .author-more {
     display: inline;
   }
@@ -463,6 +493,23 @@ I am a Ph.D. candidate in the Department of Control Science and Engineering at Z
 - [**Mixture of Low Rank Adaptation with Partial Parameter Sharing for Time Series Forecasting**](https://arxiv.org/abs/2505.17872) \
 <span style="font-size: 0.93em;"><img src="./images/logo-author.png" style="width: 1em; position: relative; top: -0.1em;"> Licheng Pan, Zhichao Chen, Haoxuan Li, **<u>Guangyi Liu</u>**, Zhijian Xu, Zhaoran Liu, Hao Wang, and Ying Wei.</span>\
 <span style="font-size: 0.93em;"><img src="./images/logo-venue.png" style="width: 0.975em; position: relative; top: -0.115em;"> **Preprint, 2025**</span>
+
+<span class='anchor' id='invited-talks'></span>
+# 🎤 Invited Talks
+
+<div class="talks-list">
+  {% for talk in site.data.talks %}
+  <article class="talk-entry">
+    <h2 class="talk-title">{{ talk.title | escape }}</h2>
+    <p class="talk-meta">
+      <time class="talk-date" datetime="{{ talk.date }}">{{ talk.date | date: "%Y.%m.%d" }}</time>
+      <span><a href="{{ talk.event_url }}">{{ talk.event | escape }}</a> · {{ talk.track | escape }}</span>
+      <span>{{ talk.location | escape }}</span>
+      {% if talk.slides_url %}<a class="talk-slides" href="{{ talk.slides_url }}" aria-label="Slides for {{ talk.title | escape }}"><i class="fas fa-file-pdf" aria-hidden="true"></i> Slides</a>{% endif %}
+    </p>
+  </article>
+  {% endfor %}
+</div>
 
 <span class='anchor' id='education'></span>
 # 📖 Education

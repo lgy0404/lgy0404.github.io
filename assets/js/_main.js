@@ -27,8 +27,8 @@ $(document).ready(function(){
   $(".sticky").Stickyfill();
 
   var stickySideBar = function(){
-    var show = $(".author__urls-wrapper button").length === 0 ? $(window).width() > 925 : !$(".author__urls-wrapper button").is(":visible");
-    // console.log("has button: " + $(".author__urls-wrapper button").length === 0);
+    var show = $(".author__urls-wrapper button:not(.wechat-copy)").length === 0 ? !$(".author__urls_sm").is(":visible") : !$(".author__urls-wrapper button:not(.wechat-copy)").is(":visible");
+    // console.log("has button: " + $(".author__urls-wrapper button:not(.wechat-copy)").length === 0);
     // console.log("Window Width: " + windowWidth);
     // console.log("show: " + show);
     //old code was if($(window).width() > 1024)
@@ -52,9 +52,9 @@ $(document).ready(function(){
 
   // Follow menu drop down
 
-  $(".author__urls-wrapper button").on("click", function() {
+  $(".author__urls-wrapper button:not(.wechat-copy)").on("click", function() {
     $(".author__urls").fadeToggle("fast", function() {});
-    $(".author__urls-wrapper button").toggleClass("open");
+    $(".author__urls-wrapper button:not(.wechat-copy)").toggleClass("open");
   });
 
   // init smooth scroll

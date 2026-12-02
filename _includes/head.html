@@ -11,7 +11,12 @@
 </script>
 
 <!-- For all browsers -->
-<link rel="stylesheet" href="assets/css/main.css">
+{% if site.github.build_revision %}
+  {% assign site_assets_version = site.github.build_revision %}
+{% else %}
+  {% assign site_assets_version = site.time | date: '%s' %}
+{% endif %}
+<link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v={{ site_assets_version }}">
 
 <meta http-equiv="cleartype" content="on">
 <head>

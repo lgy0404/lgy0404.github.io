@@ -7,7 +7,7 @@
   text: "[MobileForge](https://mobile-forge.github.io/) and [CUA-Universe](https://arxiv.org/abs/2609.05374) were accepted to **AAAI 2027**."
 - date: "2026-11"
   emoji: "🎤"
-  text: "I gave a talk at **[SEE Conf 2026](https://seeconf.antgroup.com/#agenda)** on the system architecture and algorithms behind nanoMuse."
+  text: "I gave a talk at **[SEE Conf 2026](https://seeconf.antgroup.com/#agenda)** on the system architecture and algorithms behind nanoMuse ([Slides](https://github.com/antgroup/SEEConf/blob/main/2026/%E5%8D%93%E8%B6%8A%20AI%20%E5%B7%A5%E7%A8%8B%E5%AE%9E%E8%B7%B5/3.%E5%88%98%E5%B9%BF%E4%B9%89%EF%BC%9AnanoMuse-%20Personal%20Agent%20%E7%9A%84%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%E4%B8%8E%E7%AE%97%E6%B3%95%E5%AE%9E%E8%B7%B5.pdf))."
 - date: "2026-10"
   emoji: "🚀"
   text: "We released **[nanoMuse](https://arxiv.org/abs/2610.08699)**, an open-source personal agent for every device you own. Featured as [🤗 HF Daily Paper #3](https://huggingface.co/papers/2610.08699)."

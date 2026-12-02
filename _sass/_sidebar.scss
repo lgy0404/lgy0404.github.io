@@ -268,3 +268,115 @@
     display: none;
   }
 }
+
+.author__urls-wrapper .wechat-copy {
+  display: inline-block;
+  width: auto;
+  margin: 0 0 5px;
+  padding: 2px 5px 2px 0;
+  border: 0;
+  border-radius: 2px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+
+  &:hover {
+    text-decoration: underline;
+  }
+
+  &:focus-visible {
+    outline: 2px solid $link-color;
+    outline-offset: 3px;
+  }
+}
+
+.author__urls_sm .wechat-copy--icon {
+  margin: 0;
+  padding: 0;
+  vertical-align: baseline;
+}
+
+@media (max-width: ($large - 1px)) {
+  .profile_box {
+    display: grid;
+    grid-template-columns: 75px minmax(0, 1fr);
+    gap: 8px 12px;
+    align-items: start;
+  }
+
+  .profile_box > .author__avatar {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+    display: block;
+  }
+
+  .profile_box > .author__content {
+    grid-column: 2;
+    grid-row: 1;
+    display: block;
+    min-width: 0;
+    padding-left: 0;
+    line-height: 1.35;
+  }
+
+  .profile_box .author__name {
+    line-height: 1.25;
+    overflow-wrap: anywhere;
+  }
+
+  .profile_box > .author__urls-wrapper {
+    grid-column: 2;
+    grid-row: 2;
+    display: block;
+    min-width: 0;
+    margin-left: 0;
+    cursor: auto;
+  }
+
+  .profile_box .author__urls_sm {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px 8px;
+    padding: 0;
+    font-size: 1.45em;
+    line-height: 1;
+  }
+
+  .author__urls_sm > a,
+  .author__urls_sm > .wechat-copy--icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 32px;
+    min-height: 32px;
+  }
+}
+
+.wechat-copy-status {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 1000;
+  max-width: calc(100vw - 2rem);
+  padding: 0.75rem 1rem;
+  border: 1px solid $border-color;
+  border-radius: 6px;
+  background: #fff;
+  box-shadow: 0 3px 16px rgba(#000, 0.12);
+  color: $text-color;
+  font-family: $sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+  user-select: text;
+  opacity: 0;
+  pointer-events: none;
+
+  &.is-visible {
+    opacity: 1;
+    pointer-events: auto;
+  }
+}
