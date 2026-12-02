@@ -298,6 +298,18 @@
   vertical-align: baseline;
 }
 
+.author__urls-wrapper .wechat-copy .fa-weixin {
+  color: #07a64a;
+}
+
+.author__urls-wrapper .author__social-icon {
+  display: inline-block;
+  width: 1.25em;
+  height: 1em;
+  object-fit: contain;
+  vertical-align: -0.125em;
+}
+
 @media (max-width: ($large - 1px)) {
   .profile_box {
     display: grid;
