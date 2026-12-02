@@ -262,19 +262,48 @@ redirect_from:
   .edu-logo--cumt {
     height: 1.25em;
   }
-  .exp-logo {
-    width: auto;
-    height: 1.1em;
-    margin: 0 0.25em 0 0.1em;
-    vertical-align: -0.18em;
+  .internship-logos {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: center;
+    gap: 2rem;
+    max-width: 720px;
+    margin: 1.5rem 0 2rem;
   }
-  .exp-logo--kuaishou {
-    height: 1.2em;
-    vertical-align: -0.24em;
+  .internship-logos a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 80px;
+    padding: 0.5rem;
+    border-radius: 4px;
   }
-  .exp-logo--vivo {
-    height: 0.85em;
-    vertical-align: -0.08em;
+  .internship-logos a:focus-visible {
+    outline: 2px solid #276b9c;
+    outline-offset: 4px;
+  }
+  .internship-logos img {
+    display: block;
+    width: 180px;
+    max-width: 100%;
+    height: 64px;
+    object-fit: contain;
+  }
+  .internship-logos .internship-logo--vivo {
+    width: 140px;
+  }
+  @media (max-width: 480px) {
+    .internship-logos {
+      gap: 0.75rem;
+      margin: 1rem 0 1.5rem;
+    }
+    .internship-logos a {
+      min-height: 64px;
+      padding: 0.25rem;
+    }
+    .internship-logos img {
+      height: 48px;
+    }
   }
   @media (max-width: 900px) {
     .paper-card {
@@ -292,7 +321,7 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 # About me
 
-I am a Ph.D. candidate in the Department of Control Science and Engineering at Zhejiang University (ZJU), where I have been since 2023, under the supervision of [Prof. Yong Liu](https://person.zju.edu.cn/yongliu), [Prof. Jiangning Zhang](https://zhangzjn.github.io/), and [Dr. Liang Liu](https://scholar.google.com/citations?user=Kkg3IPMAAAAJ&hl=en) at the [ZJU APRIL Lab](https://april.zju.edu.cn/). My research explores the foundations of **universal digital agents**: intelligent systems that can understand digital environments, adapt to new tasks, and assist people across apps, devices, and software workflows.
+I am a Ph.D. candidate in the Department of Control Science and Engineering at Zhejiang University (ZJU), where I have been since 2023, under the supervision of [Prof. Yong Liu](https://person.zju.edu.cn/yongliu), [Prof. Jiangning Zhang](https://zhangzjn.github.io/), and [Dr. Liang Liu](https://scholar.google.com/citations?user=Kkg3IPMAAAAJ&hl=en) at the [ZJU APRIL Lab](https://april.zju.edu.cn/). I have research internship experience at [vivo AI Lab](https://www.vivo.com.cn/), [Kuaishou](https://www.kuaishou.com/), and the [Qwen Team](https://qwen.ai/). My research explores the foundations of **universal digital agents**: intelligent systems that can understand digital environments, adapt to new tasks, and assist people across apps, devices, and software workflows.
 
 <div class="profile-stats" markdown="1">
 
@@ -522,12 +551,19 @@ I am a Ph.D. candidate in the Department of Control Science and Engineering at Z
   Advisor: [Prof. Wei Dai](https://faculty.cumt.edu.cn/DaiW/zh_CN/img/175786/list/%7B%7B:linkUrl%7D%7D); Ranking: No.1/203 overall; National Scholarship recipient.
 
 <span class='anchor' id='experiences'></span>
-# 💻 Experiences
+## Internship and Cooperation
 
-- 2025.08 - 2026.07 | <img src="./images/logos/kuaishou-icon.png" class="exp-logo exp-logo--kuaishou" alt="Kuaishou logo"> Kuaishou Technology, Hangzhou \
-  Research Intern; Mentor: [Martin Li](https://scholar.google.com/citations?user=atSPcL8AAAAJ&hl=zh-CN).
-- 2024.08 - 2025.08 | <img src="./images/logos/vivo-logo.svg" class="exp-logo exp-logo--vivo" alt="vivo logo"> vivo AI Lab  
-  Research Intern; Mentors: [Dr. Liang Liu](https://scholar.google.com/citations?user=Kkg3IPMAAAAJ&hl=en) and [Prof. Hongsheng Li](https://www.ee.cuhk.edu.hk/~hsli/).
+<div class="internship-logos" aria-label="Internship and cooperation organizations">
+  <a href="https://www.vivo.com.cn/" aria-label="vivo AI Lab">
+    <img class="internship-logo--vivo" src="{{ '/images/logos/vivo-logo.svg' | relative_url }}" alt="vivo AI Lab" loading="lazy">
+  </a>
+  <a href="https://www.kuaishou.com/" aria-label="Kuaishou">
+    <img src="{{ '/images/logos/kuaishou-wordmark.png' | relative_url }}" alt="Kuaishou" loading="lazy">
+  </a>
+  <a href="https://qwen.ai/" aria-label="Qwen Team">
+    <img src="{{ '/images/logos/qwen-wordmark.jpg' | relative_url }}" alt="Qwen Team" loading="lazy">
+  </a>
+</div>
 
 # 🏆 Honors & Awards
 

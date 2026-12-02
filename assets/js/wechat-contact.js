@@ -27,9 +27,9 @@
           throw new Error("Clipboard unavailable");
         }
         await navigator.clipboard.writeText(id);
-        showStatus("WeChat ID copied: " + id, true);
+        showStatus("WeChat ID copied.", true);
       } catch (error) {
-        showStatus("Please copy this WeChat ID manually: " + id, false);
+        showStatus("Unable to copy WeChat ID. Please try again.", false);
       }
     });
   });

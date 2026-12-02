@@ -32,7 +32,7 @@
         <li><a href="mailto:{{ author.email }}"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i> Email</a></li>
       {% endif %}
       {% if author.wechat %}
-        <li><button type="button" class="wechat-copy" data-wechat-id="{{ author.wechat | escape }}" aria-label="Copy WeChat ID: {{ author.wechat | escape }}" title="Copy WeChat ID: {{ author.wechat | escape }}"><i class="fab fa-fw fa-weixin" aria-hidden="true"></i> WeChat: {{ author.wechat | escape }}</button></li>
+        <li><button type="button" class="wechat-copy" data-wechat-id="{{ author.wechat | escape }}" aria-label="Copy WeChat ID" title="Click to copy WeChat ID"><i class="fab fa-fw fa-weixin" aria-hidden="true"></i> WeChat</button></li>
       {% endif %}
       {% if author.keybase %}
         <li><a href="https://keybase.io/{{ author.keybase }}"><i class="fas fa-fw fa-key" aria-hidden="true"></i> Keybase</a></li>
@@ -133,7 +133,7 @@
         <a href="mailto:{{ author.email }}"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i></a>
       {% endif %}
       {% if author.wechat %}
-        <button type="button" class="wechat-copy wechat-copy--icon" data-wechat-id="{{ author.wechat | escape }}" aria-label="Copy WeChat ID: {{ author.wechat | escape }}" title="Copy WeChat ID: {{ author.wechat | escape }}"><i class="fab fa-fw fa-weixin" aria-hidden="true"></i></button>
+        <button type="button" class="wechat-copy wechat-copy--icon" data-wechat-id="{{ author.wechat | escape }}" aria-label="Copy WeChat ID" title="Click to copy WeChat ID"><i class="fab fa-fw fa-weixin" aria-hidden="true"></i></button>
       {% endif %}
       {% if author.keybase %}
         <a href="https://keybase.io/{{ author.keybase }}"><i class="fas fa-fw fa-key" aria-hidden="true"></i></a>
