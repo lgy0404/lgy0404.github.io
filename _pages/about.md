@@ -262,6 +262,27 @@ redirect_from:
   .edu-logo--cumt {
     height: 1.25em;
   }
+  .intro-affiliation {
+    white-space: nowrap;
+  }
+  .intro-affiliation .intro-logo {
+    display: inline-block;
+    width: 1.15em;
+    height: 1.15em;
+    margin-right: 0.2em;
+    vertical-align: -0.2em;
+    object-fit: contain;
+  }
+  .intro-affiliation .intro-logo--zju {
+    width: 1.25em;
+    height: 1.25em;
+    vertical-align: -0.25em;
+  }
+  .intro-affiliation .intro-logo--vivo {
+    width: 2.2em;
+    height: 0.7em;
+    vertical-align: -0.02em;
+  }
   .internship-logos {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -321,7 +342,7 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 # About me
 
-I am a Ph.D. candidate in the Department of Control Science and Engineering at Zhejiang University (ZJU), where I have been since 2023, under the supervision of [Prof. Yong Liu](https://person.zju.edu.cn/yongliu), [Prof. Jiangning Zhang](https://zhangzjn.github.io/), and [Dr. Liang Liu](https://scholar.google.com/citations?user=Kkg3IPMAAAAJ&hl=en) at the [ZJU APRIL Lab](https://april.zju.edu.cn/). My research experience includes internships and collaborations with [vivo AI Lab](https://www.vivo.com.cn/), [Kuaishou](https://www.kuaishou.com/), and the [Qwen Team](https://qwen.ai/). My research explores the foundations of **universal digital agents**: intelligent systems that can understand digital environments, adapt to new tasks, and assist people across apps, devices, and software workflows.
+I am a Ph.D. candidate in the Department of Control Science and Engineering at <span class="intro-affiliation"><img class="intro-logo intro-logo--zju" src="/images/logos/zju-logo-1.png" alt="" aria-hidden="true">Zhejiang University (ZJU)</span>, where I have been since 2023, under the supervision of [Prof. Yong Liu](https://person.zju.edu.cn/yongliu), [Prof. Jiangning Zhang](https://zhangzjn.github.io/), and [Dr. Liang Liu](https://scholar.google.com/citations?user=Kkg3IPMAAAAJ&hl=en) at the [ZJU APRIL Lab](https://april.zju.edu.cn/). My research experience includes internships and collaborations with <a class="intro-affiliation" href="https://www.vivo.com.cn/"><img class="intro-logo intro-logo--vivo" src="/images/logos/vivo-logo.svg" alt="" aria-hidden="true">vivo AI Lab</a>, <a class="intro-affiliation" href="https://www.kuaishou.com/"><img class="intro-logo" src="/images/logos/kuaishou-icon.png" alt="" aria-hidden="true">Kuaishou</a>, and the <a class="intro-affiliation" href="https://qwen.ai/"><img class="intro-logo" src="/images/logos/qwen-icon.png" alt="" aria-hidden="true">Qwen Team</a>. My research explores the foundations of **universal digital agents**: intelligent systems that can understand digital environments, adapt to new tasks, and assist people across apps, devices, and software workflows.
 
 <div class="profile-stats" markdown="1">
 
@@ -551,7 +572,7 @@ I am a Ph.D. candidate in the Department of Control Science and Engineering at Z
   Advisor: [Prof. Wei Dai](https://faculty.cumt.edu.cn/DaiW/zh_CN/img/175786/list/%7B%7B:linkUrl%7D%7D); Ranking: No.1/203 overall; National Scholarship recipient.
 
 <span class='anchor' id='experiences'></span>
-## Internship and Cooperation
+## 🤝 Internship and Cooperation
 
 <div class="internship-logos" aria-label="Internship and cooperation organizations">
   <a href="https://www.vivo.com.cn/" aria-label="vivo AI Lab">
