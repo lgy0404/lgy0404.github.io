@@ -43,6 +43,9 @@
       {% if author.twitter %}
         <li><a href="https://x.com/{{ author.twitter }}"><img class="author__social-icon" src="{{ '/images/logos/x.svg' | relative_url }}" alt="" aria-hidden="true"> X</a></li>
       {% endif %}
+      {% if author.xiaohongshu %}
+        <li><a href="{{ author.xiaohongshu | escape }}" target="_blank" rel="noopener noreferrer"><img class="author__social-icon" src="{{ '/images/logos/xiaohongshu.png' | relative_url }}" alt="" aria-hidden="true"> Xiaohongshu</a></li>
+      {% endif %}
       {% if author.facebook %}
         <li><a href="https://www.facebook.com/{{ author.facebook }}"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i> Facebook</a></li>
       {% endif %}
@@ -143,6 +146,9 @@
       {% endif %}
       {% if author.twitter %}
         <a href="https://x.com/{{ author.twitter }}" aria-label="X" title="X"><img class="author__social-icon" src="{{ '/images/logos/x.svg' | relative_url }}" alt="" aria-hidden="true"></a>
+      {% endif %}
+      {% if author.xiaohongshu %}
+        <a href="{{ author.xiaohongshu | escape }}" target="_blank" rel="noopener noreferrer" aria-label="Xiaohongshu" title="Xiaohongshu"><img class="author__social-icon" src="{{ '/images/logos/xiaohongshu.png' | relative_url }}" alt="" aria-hidden="true"></a>
       {% endif %}
       {% if author.facebook %}
         <a href="https://www.facebook.com/{{ author.facebook }}"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i></a>
