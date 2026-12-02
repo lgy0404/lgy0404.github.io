@@ -1,0 +1,52 @@
+.sidebar img.hf-brand-logo,
+.page__content img.hf-brand-logo {
+  display: inline-block;
+  flex: 0 0 auto;
+  width: 1.1em;
+  height: 1.1em;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  object-fit: contain;
+  vertical-align: -0.15em;
+}
+.page__content a:hover img.hf-brand-logo,
+.page__content a:focus img.hf-brand-logo { box-shadow: none; }
+.sidebar .author__urls-wrapper img.hf-brand-logo {
+  width: 1.25em;
+  height: 1.1em;
+}
+.page__content .profile-metrics__label img.hf-brand-logo {
+  width: 14px;
+  height: 14px;
+}
+.page__content .hf-download-badge__logo img.hf-brand-logo {
+  width: 14px;
+  height: 14px;
+}
+.page__content .hf-paper-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 21px;
+  margin: 0 0.12rem 0.18rem 0;
+  padding-left: 5px;
+  overflow: hidden;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background: #fff;
+  color: #333;
+  font: 11px / 19px Verdana, Geneva, sans-serif;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+.page__content .hf-paper-badge img.hf-brand-logo {
+  width: 14px;
+  height: 14px;
+}
+.hf-paper-badge__rank {
+  padding: 0 5px;
+  border-left: 1px solid #ddd;
+}
