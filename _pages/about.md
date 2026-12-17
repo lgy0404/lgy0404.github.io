@@ -399,7 +399,7 @@ I am a Ph.D. candidate in the Department of Control Science and Engineering at <
 <div class="paper-card">
   <div class="paper-card__image">
     <div class="paper-card__thumb">
-      <span class="paper-card__badge paper-card__badge--venue">Preprint</span>
+      <span class="paper-card__badge paper-card__badge--venue">ICLR 2027</span>
       <a href="https://arxiv.org/abs/2606.19926">
         <img src="./images/paper-images/memgui-agent-conact.webp" alt="MemGUI-Agent ConAct framework" width="1200" height="403" loading="lazy" decoding="async">
       </a>
@@ -407,7 +407,7 @@ I am a Ph.D. candidate in the Department of Control Science and Engineering at <
   </div>
   <div class="paper-card__content">
     <p class="paper-card__title"><a href="https://arxiv.org/abs/2606.19926"><strong>MemGUI-Agent: An End-to-End Long-Horizon Mobile GUI Agent with Proactive Context Management</strong></a></p>
-    <div class="paper-card__meta"><img src="./images/logo-author.png" style="width: 1em; position: relative; top: -0.1em;" loading="lazy" decoding="async"> <strong><u>Guangyi Liu</u></strong>, Gao Wu, Congxiao Liu, Pengxiang Zhao, Liang Liu, <span class="author-more"><input type="checkbox" id="author-more-1" class="author-toggle"><label for="author-more-1" class="more-label">5 More Authors</label><label for="author-more-1" class="author-rest"> Mading Li, Zhang Qi, Mengyan Wang, Liang Guo, and Yong Liu.</label></span></div>
+    <div class="paper-card__meta"><img src="./images/logo-author.png" style="width: 1em; position: relative; top: -0.1em;" loading="lazy" decoding="async"> <strong><u>Guangyi Liu</u></strong>, Gao Wu, Congxiao Liu, Pengxiang Zhao, Mading Li, <span class="author-more"><input type="checkbox" id="author-more-1" class="author-toggle"><label for="author-more-1" class="more-label">9 More Authors</label><label for="author-more-1" class="author-rest"> Liang Liu, Hao Wang, WenHao Wang, Jiaao Li, Zhang Qi, Mengyan Wang, Liang Guo, Jiangning Zhang, and Yong Liu.</label></span></div>
     <ul class="paper-card__highlights">
       <li>Introduces MemGUI-Agent, an end-to-end long-horizon mobile GUI agent built on ConAct, which unifies history folding, UI memory, and self-describing step outputs within one policy.</li>
       <li>Constructs MemGUI-3K with 2,956 full ConAct-annotated trajectories and trains MemGUI-8B-SFT, achieving the best open-data 8B performance on MemGUI-Bench and generalizing to out-of-distribution MobileWorld.</li>
@@ -479,6 +479,10 @@ I am a Ph.D. candidate in the Department of Control Science and Engineering at <
 </div>
 
 ## Selected Collaborations
+
+- [**Deep Time-series Forecasting Needs Kernelized Moment Balancing**](https://arxiv.org/abs/2602.00717v2) \
+<span style="font-size: 0.93em;"><img src="./images/logo-author.png" style="width: 1em; position: relative; top: -0.1em;" loading="lazy" decoding="async"> Licheng Pan, Haocheng Yang, Shuting He, Han Zheng, Yuzhou Chen, **<u>Guangyi Liu</u>**, Kangning Zhang, Zhixuan Chu, Yuan Lu, and Hao Wang.</span>\
+<span style="font-size: 0.93em;"><img src="./images/logo-venue.png" style="width: 0.975em; position: relative; top: -0.115em;" loading="lazy" decoding="async"> **ICLR 2027**</span>
 
 - [**CUA-Universe: A Scalable and Dynamic Environment for Hybrid GUI+CLI Agents**](https://arxiv.org/abs/2609.05374) \
 <span style="font-size: 0.93em;"><img src="./images/logo-author.png" style="width: 1em; position: relative; top: -0.1em;" loading="lazy" decoding="async"> Haoting Shi, Wenhao Wang, Weicheng Fang, Yaozhong Liang, Tian Jin, Pengxiang Zhao, **<u>Guangyi Liu</u>**, Siheng Chen, and Yanfeng Wang.</span>\
