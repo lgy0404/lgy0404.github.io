@@ -3,6 +3,9 @@
 # Combine papers accepted to the same conference in the same announcement cycle.
 # Use the documented announcement month; retain year-only dates when month is unknown.
 - date: "2026-12"
+  emoji: "🎤"
+  text: "I gave a talk on [nanoMuse](https://github.com/nano-muse/nanoMuse) and joined a panel on personal agents at [AgenticAICon 2026](https://agenticaicon.zhidx.com/2026beijing/) in Beijing."
+- date: "2026-12"
   emoji: "🎉"
   text: "[MobileForge](https://mobile-forge.github.io/) and [CUA-Universe](https://arxiv.org/abs/2609.05374) were accepted to AAAI 2027."
 - date: "2026-11"
